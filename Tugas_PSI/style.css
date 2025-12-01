@@ -1,0 +1,88 @@
+:root {
+    --primary: #4CAF50;
+    --danger: #f44336;
+    --dark: #333;
+    --light: #f4f4f4;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef2f5;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Utilities */
+.hidden { display: none !important; }
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* Forms */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: var(--primary);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover { opacity: 0.9; }
+#logoutBtn { background-color: var(--danger); font-size: 0.8rem; }
+.auth-buttons { display: flex; gap: 10px; }
+
+/* Task List */
+ul { list-style: none; padding: 0; }
+
+.task-item {
+    background: white;
+    border-bottom: 1px solid #eee;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-item.completed .task-info {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.task-info h4 { margin: 0 0 5px 0; }
+.task-meta { font-size: 0.85rem; color: #666; }
+
+.actions button {
+    margin-left: 5px;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+}
+
+.btn-delete { background-color: var(--danger); }
+.btn-check { background-color: #2196F3; }
